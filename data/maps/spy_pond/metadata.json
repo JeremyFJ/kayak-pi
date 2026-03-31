@@ -1,0 +1,11 @@
+{
+  "id": "spy_pond",
+  "name": "Spy Pond",
+  "description": "Offline bathymetry map for Spy Pond",
+  "source_type": "mbtiles",
+  "mbtiles_file": "spy_pond.mbtiles",
+  "min_zoom": 2,
+  "max_zoom": 16,
+  "center": [42.408438, -71.154511],
+  "bounds": [[42.402747, -71.163650], [42.413017, -71.147968]]
+}
